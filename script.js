@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function displayWeatherData(weatherData) {
     cityName.innerHTML = `City: ${weatherData.name.charAt(0).toUpperCase() + weatherData.name.slice(1)}`;
-    temperature.innerHTML = `Temperature: ${weatherData.main.temp}&deg;C`;
+    temperature.innerHTML = `Temperature: ${weatherData.main.temp_min}&deg;C`;
     description.innerHTML = `Description: ${weatherData.weather[0].description}`;
     weatherGif.src = getGifForCondition(weatherData.weather[0].main);
     weatherInfo.classList.remove('hidden');

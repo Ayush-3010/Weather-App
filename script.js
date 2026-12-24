@@ -24,7 +24,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   async function fetchWeatherData(city) {
-    const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&appid=${API_key}`;
+    const url = `https://api.openweathermap.org/data/2.5/weather?q=${cityy}&units=metric&appid=${API_key}`;
     const response = await fetch(url);
     if (!response.ok) {
       throw new Error("City not found");
